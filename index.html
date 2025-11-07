@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Footer — Responsive (iPhone SE / iPad Mini / Desktop)</title>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style>
+    
+    body { background-color: #111213; } 
+  </style>
+</head>
+<body>
+
+ 
+  <div class="min-h-screen flex items-start justify-center py-8 px-4">
+    <div class="w-full max-w-6xl">
+
+      
+      <footer class="bg-[#659f8f] rounded-lg p-8 md:p-10 shadow-sm">
+
+       
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+          
+          <div class="lg:col-span-7">
+            <h2 class="text-[20px] lg:text-[22px] font-semibold mb-6 text-[#233333]">
+              Subscribe to our newsletter for updates.
+            </h2>
+
+            <form class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4" action="#" method="GET" aria-label="Subscribe form">
+            
+              <input
+                type="email"
+                name="email"
+                placeholder="Email Address"
+                class="
+                  bg-white placeholder-gray-400 text-gray-700
+                  px-4 py-3 rounded-md shadow-sm border border-transparent
+                  focus:outline-none focus:ring-2 focus:ring-[#d86943]
+                  w-full                 /* mobile: full width */
+                  sm:w-auto sm:flex-none /* small: adapt to content */
+                  md:w-64               /* tablet (>=768px): 16rem = 256px -> SHORTER */
+                  lg:w-64               /* desktop (>=1024px): keep the shorter width */
+                "
+                required
+                aria-label="Email address"
+              />
+
+              
+              <button
+                type="submit"
+                class="bg-[#d86943] hover:bg-[#c35b38] text-white font-medium px-6 py-3 rounded-md shadow-sm w-full sm:w-auto transition-colors"
+              >
+                Subscribe
+              </button>
+            </form>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            
+            <div>
+            <h3 class="font-semibold mb-4 text-[#223333]">Quick Link</h3>
+            <ul class="space-y-3 text-sm text-[#143333]">
+            <li><a class="hover:underline" href="#">Home</a></li>
+            <li><a class="hover:underline" href="#">Who We Are</a></li>
+            <li><a class="hover:underline" href="#">Our Philosophy</a></li>
+            </ul>
+            </div>
+
+            <div>
+            <h3 class="font-semibold mb-4 text-[#223333]">Technologies</h3>
+            <ul class="space-y-3 text-sm text-[#143333]">
+            <li><a class="hover:underline" href="#">HTML</a></li>
+            <li><a class="hover:underline" href="#">CSS</a></li>
+            <li><a class="hover:underline" href="#">JavaScript</a></li>
+            </ul>
+            </div>
+            </div>
+            </div>
+
+    
+        <hr class="my-8 border-t border-[#d86943] opacity-90" />
+
+        <div class="flex justify-center lg:justify-start items-center">
+          <a href="#" class="inline-block">
+            <img
+              src="https://codespace-assets.global.ssl.fastly.net/wp/assets/website/codespace-primary-logo-light.svg"
+              alt="CodeSpace logo"
+              class="h-8 md:h-9"
+            />
+          </a>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>
